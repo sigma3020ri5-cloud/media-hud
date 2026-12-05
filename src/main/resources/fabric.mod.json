@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "mediahud",
+  "version": "${version}",
+  "name": "Media HUD",
+  "description": "Shows whatever is playing on your PC (Spotify, browser, anything) on the HUD with album art, progress, synced lyrics, and play/pause/previous/next controls.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.mediahud.MediaHudClient"] },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

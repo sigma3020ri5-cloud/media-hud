@@ -1,0 +1,8 @@
+{
+  "key.category.mediahud.main": "Media HUD",
+  "key.mediahud.play_pause": "Play / Pause",
+  "key.mediahud.previous": "Previous Song",
+  "key.mediahud.next": "Next Song",
+  "key.mediahud.toggle_lyrics": "Toggle Lyrics",
+  "key.mediahud.toggle_hud": "Toggle Media HUD"
+}
